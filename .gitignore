@@ -1,0 +1,7 @@
+./test_map
+*.o
+./main
+.vscode
+highscore.txt
+.DS_Store
+*Zone.Identifier

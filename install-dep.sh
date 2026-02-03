@@ -1,0 +1,1 @@
+apt-get update -qq && apt-get install -y make clang libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev

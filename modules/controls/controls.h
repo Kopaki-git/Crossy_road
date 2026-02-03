@@ -1,0 +1,1 @@
+void captureKeys(void (*keyFunctions[256])(void));
